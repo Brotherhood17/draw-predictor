@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-04T16:35:16.216175+00:00",
+  "updated_at": "2026-12-04T19:57:40.582040+00:00",
   "league_draw_rate": 0.281,
   "tiers": {
     "1": {
       "label": "The Locks",
-      "released_at": "2026-12-04T16:35:16.215995+00:00",
+      "released_at": "2026-12-04T19:57:40.581892+00:00",
       "picks": [
         {
           "home": "Team K",
@@ -67,7 +67,7 @@
     },
     "2": {
       "label": "The Watch List",
-      "released_at": "2026-12-04T16:35:16.216015+00:00",
+      "released_at": "2026-12-04T19:57:40.581907+00:00",
       "picks": [
         {
           "home": "Team B",
@@ -109,7 +109,7 @@
     },
     "3": {
       "label": "Final Calls",
-      "released_at": "2026-12-04T16:35:16.216018+00:00",
+      "released_at": "2026-12-04T19:57:40.581910+00:00",
       "picks": [
         {
           "home": "Team G",
